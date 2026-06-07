@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Lista de Filmes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="tela-login">
+    <div class="login-box">
+      <h1> CineList</h1>
+      <p class="subtitulo">Sua lista de filmes assistidos</p>
+      <input type="text" id="usuario" placeholder="Usuário">
+      <input type="password" id="senha" placeholder="Senha">
+      <span id="erro-login" class="erro"></span>
+      <button id="btn-entrar">Entrar</button>
+    </div>
+  </div>
+
+  <div id="tela-lista">
+    <div class="container">
+      <div class="cabecalho">
+        <h2> Meus Filmes</h2>
+        <button id="btn-sair">Sair</button>
+      </div>
+      <div class="form-adicionar">
+        <input type="text" id="novo-item" placeholder="Nome do filme...">
+        <span id="erro-item" class="erro"></span>
+        <div class="botoes-adicionar">
+          <button id="btn-inicio">+ Início</button>
+          <button id="btn-fim">+ Fim</button>
+        </div>
+      </div>
+      <ul id="lista"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

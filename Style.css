@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background-color: #111;
+  color: #eee;
+  min-height: 100vh;
+}
+
+.oculto {
+  display: none;
+}
+
+#tela-login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #111;
+}
+
+.login-box {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  padding: 40px 36px;
+  width: 340px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-box h1 {
+  font-size: 24px;
+  text-align: center;
+  color: #f5c518;
+  margin-bottom: 2px;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+input {
+  padding: 10px 12px;
+  background-color: #252525;
+  border: 1px solid #444;
+  border-radius: 3px;
+  color: #eee;
+  font-size: 14px;
+  font-family: Georgia, serif;
+  width: 100%;
+}
+
+input:focus {
+  outline: none;
+  border-color: #f5c518;
+}
+
+button {
+  padding: 10px;
+  background-color: #f5c518;
+  color: #111;
+  border: none;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: Georgia, serif;
+}
+
+button:hover {
+  background-color: #e0b215;
+}
+
+.erro {
+  color: #e05050;
+  font-size: 12px;
+  min-height: 16px;
+  display: block;
+}
+
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.cabecalho h2 {
+  font-size: 22px;
+  color: #f5c518;
+}
+
+.btn-sair {
+  background-color: transparent;
+  border: 1px solid #555;
+  color: #aaa;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+.btn-sair:hover {
+  border-color: #f5c518;
+  color: #f5c518;
+  background-color: transparent;
+}
+
+.form-adicionar {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  padding: 18px;
+  border-radius: 4px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.botoes-adicionar {
+  display: flex;
+  gap: 8px;
+}
+
+.botoes-adicionar button {
+  flex: 1;
+  font-size: 13px;
+}
+
+#lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#lista li {
+  background-color: #1a1a1a;
+  border: 1px solid #2e2e2e;
+  border-radius: 3px;
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+}
+
+#lista li:hover {
+  border-color: #444;
+}
+
+.nome-filme {
+  flex: 1;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.acoes button {
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: normal;
+  background-color: transparent;
+}
+
+.btn-editar {
+  border: 1px solid #555;
+  color: #bbb;
+}
+
+.btn-editar:hover {
+  border-color: #f5c518;
+  color: #f5c518;
+  background-color: transparent;
+}
+
+.btn-remover {
+  border: 1px solid #555;
+  color: #bbb;
+}
+
+.btn-remover:hover {
+  border-color: #e05050;
+  color: #e05050;
+  background-color: transparent;
+}
+
+.input-edicao {
+  flex: 1;
+  margin-right: 8px;
+  font-size: 14px;
+}
